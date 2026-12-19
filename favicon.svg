@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fauna &amp; Flora Census">
+  <rect width="64" height="64" rx="12" fill="hsl(54 22% 96%)"/>
+  <path d="M9 40c6.4 0 10.4-2.8 14-7.2l8.4-10c2.8-3.2 7.2-4.4 11.2-3l6.8 2.4" fill="none" stroke="hsl(62 30% 34%)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M9 40c9.2 4.8 19.2 5.2 26.8 1.2 7.6-4 12-11.6 12.4-20.4" fill="none" stroke="hsl(224 24% 17%)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="45.2" cy="18.8" r="2.6" fill="hsl(32 28% 38%)"/>
+</svg>
