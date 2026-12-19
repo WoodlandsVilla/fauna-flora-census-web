@@ -1,0 +1,23 @@
+# Fauna & Flora Census
+
+> Fauna & Flora Census is a geographically aware bird census field book. On opening it, the browser position sets the site, the nearby place name is resolved, and real species recorded near that point load ready to count. Volunteers tally birds, other fauna and flora with counts, sectors 1 to 4, weather and notes, then file the counts to a shared log.
+
+Fauna & Flora Census is built for volunteer counts on coastal conservation reserves, with site presets for CapeNature reserves in the Western Cape and Peace Parks Foundation transfrontier parks in southern Africa. Species lists come from nearby iNaturalist records, with photos and attribution, and fall back to a curated regional list when the network is unavailable.
+
+## Key pages
+
+- [Fauna & Flora Census census](/): the field book itself. Sets the site from your position or a partner site preset, loads nearby birds, other fauna and flora, and files counts with sector, date, weather and notes.
+- [Count log](/log): every filed count, newest first, with a date range filter, per-site summary cards, a species breakdown, inline edits and deletes, and CSV export.
+
+## How a count works
+
+1. Open the census and allow location, or pick a partner site.
+2. Choose a group (birds, other fauna, flora) and add species to the count sheet.
+3. Set the number counted, the sector (1 to 4), the date, the weather and any notes.
+4. File the sheet, then review or export it from the count log.
+
+## Notes
+
+- Species data: iNaturalist observations near the site, with photo credit shown in the identification view.
+- Place names: OpenStreetMap Nominatim reverse geocoding.
+- Records are stored per site and date, and the CSV export includes date, site, region, sector, group, common name, scientific name, count, weather, notes and coordinates.

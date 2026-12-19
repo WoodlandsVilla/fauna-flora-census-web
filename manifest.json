@@ -1,0 +1,36 @@
+{
+  "id": "./",
+  "short_name": "Fauna & Flora",
+  "name": "Fauna & Flora Census",
+  "description": "Field notebook for bird counts at partner reserves: file counts, track casualties and read the shared census log.",
+  "lang": "en",
+  "dir": "ltr",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "theme_color": "#6F713D",
+  "background_color": "#F7F7F3",
+  "categories": ["productivity", "education", "utilities"],
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
+  ]
+}
