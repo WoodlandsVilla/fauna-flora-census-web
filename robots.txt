@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://woodlandsvilla.github.io/fauna-flora-census-web/sitemap.xml
+Sitemap: https://census.source4supply.co.uk/sitemap.xml
