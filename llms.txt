@@ -8,6 +8,8 @@ Fauna & Flora Census is built for volunteer counts on coastal conservation reser
 
 - [Fauna & Flora Census census](/): the field book itself. Sets the site from your position or a partner site preset, loads nearby birds, other fauna and flora, and files counts with sector, date, weather and notes.
 - [Winged Wonders](/winged-wonders): featured UK category for birds, butterflies, moths, dragonflies and pollinators, with a species guide, live sighting totals and quick logging.
+- [Global Lichen Census](/lichen-census): featured worldwide option for lichens, with an informative landing page on lichens as air-quality sensors, a field guide to the crustose, foliose, fruticose and squamulose growth forms, substrates, a global lichen guide, live sighting totals and quick logging with growth form, substrate, time, GPS position, live weather and optional host tree or flora.
+
 - [Count log](/log): every filed count, newest first, with a date range filter, per-site summary cards, a species breakdown, inline edits and deletes, and CSV export.
 
 ## How a count works
